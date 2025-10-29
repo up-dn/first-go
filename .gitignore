@@ -1,0 +1,7 @@
+# .gitignore for Go
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+vendor/
